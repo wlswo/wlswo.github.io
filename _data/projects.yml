@@ -26,6 +26,12 @@
   icon: laps
   about: true
 
+- name: 고양이 편의점
+  desc: 알바냥이 정리 퍼즐
+  url: https://wlswo.me/cat-store/
+  icon: cat-store
+  about: true
+
 - name: Lucidus
   desc: digital business cards
   url: https://github.com/wlswo/Lucidus
