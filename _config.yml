@@ -20,7 +20,7 @@ title: Ephemeris
 # Optional. Added to the home page's tab title ("title - subtitle")
 subtitle:
 # Description for search engines and link previews (a post's own description wins)
-description: "JaeJin(wlswo)의 개발 블로그. 독서 기록 앱 퍼필, 시험 회독 계획 앱 Laps, 정리 퍼즐 게임 고양이 편의점 등 직접 만든 앱을 소개합니다."
+description: "JaeJin(wlswo)의 개발 블로그. 독서 기록 앱 퍼필, 시험 회독 계획 앱 Laps, AI 가계부 앱 Moo, 정리 퍼즐 게임 고양이 편의점 등 직접 만든 앱을 소개합니다."
 # Your name: lock screen, About This Mac, System Settings, Mail, © line
 author: JaeJin
 # Language of the page (<html lang>)

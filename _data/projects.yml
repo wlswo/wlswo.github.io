@@ -32,6 +32,12 @@
   icon: cat-store
   about: true
 
+- name: Moo
+  desc: 말하면 적는 AI 가계부앱
+  url: https://wlswo.me/moo/ko/
+  icon: moo
+  about: true
+
 - name: Lucidus
   desc: digital business cards
   url: https://github.com/wlswo/Lucidus
